@@ -1,0 +1,24 @@
+{
+  "Diabetes": {
+    "Yoga": ["Vajrasana", "Shavasana", "Mandukasana"],
+    "Diet": ["Avoid sugar drinks", "Eat whole grains", "Add leafy vegetables"]
+  },
+  "Heart": {
+    "Yoga": ["Anulom Vilom", "Bhujangasana", "Tadasana"],
+    "Diet": ["Low salt", "Eat green vegetables", "Avoid fried food"]
+  },
+  "Stress": {
+    "Low": {
+      "Yoga": ["Vajrasana", "Shavasana"],
+      "Diet": ["Light dinner", "Fruits & nuts"]
+    },
+    "Medium": {
+      "Yoga": ["Balasana", "Anulom Vilom"],
+      "Diet": ["Green tea", "Avoid junk food"]
+    },
+    "High": {
+      "Yoga": ["Yoga Nidra", "Nadi Shodhana"],
+      "Diet": ["Avoid caffeine", "Meditate daily"]
+    }
+  }
+}
